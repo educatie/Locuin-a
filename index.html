@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curs: Locuința</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="logo">
+                <h1>🏠 Locuința</h1>
+                <p>Curs educațional</p>
+            </div>
+            <ul id="chapter-list">
+                <!-- Chapters will be injected here by JS -->
+            </ul>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="content-area">
+            <header>
+                <button id="toggle-menu" class="mobile-only">☰ Meniu</button>
+                <h2 id="current-chapter-title">Bine ai venit!</h2>
+            </header>
+
+            <div id="lesson-content" class="lesson-container">
+                <!-- Lesson content injected here -->
+                <div class="welcome-screen">
+                    <h3>Bun venit la cursul despre Locuință!</h3>
+                    <p>Selectează un capitol din meniu pentru a începe.</p>
+                    <p>Vei învăța despre tipurile de locuințe, funcțiile lor și cum să le compartimentezi corect.</p>
+                    <button class="start-btn" onclick="loadChapter(0)">Începe cursul</button>
+                </div>
+            </div>
+
+            <!-- Quiz Section (Hidden by default) -->
+            <div id="quiz-container" class="quiz-container hidden">
+                <h3>📝 Verifică-ți cunoștințele</h3>
+                <div id="quiz-questions"></div>
+                <button id="submit-quiz" class="btn-primary">Verifică răspunsurile</button>
+                <div id="quiz-result" class="quiz-result hidden"></div>
+            </div>
+
+            <!-- Navigation Buttons -->
+            <div class="navigation-controls">
+                <button id="prev-btn" class="nav-btn" disabled>⬅ Anterior</button>
+                <button id="next-btn" class="nav-btn">Următor ➡</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
